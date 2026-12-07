@@ -1,0 +1,36 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# Environment Variables & Secrets (API keys safe rakhnyasathi)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Large Demo ZIPs & Exported Output Files
+*.zip
+*.xlsx
+*.csv
+!requirements.txt
+
+# Local Resume Data Folders (privacy sathi)
+resumes_folder/
+Resume_dada_21/
+Resume dada-*/
+
+# IDE & OS Junk Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
